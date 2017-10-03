@@ -1,11 +1,11 @@
-#Campers Community
+## Campers Community
 
-##Problem Statement and Overview
+## Problem Statement and Overview
 The problem that this website addresses has to do with the inability for a community to form around the recommending, locating, and selecting of campsites in a particular state or region. Depending on the type of campsite, you may need to visit one of several different booking websites, which fragments community formation. 
 
 My intent is to provide a better user experience through the development of a website that is focued first on fostering a community of avid campers by connecting them with each other as well as with key contacts at campgrounds, providing a way for them to provide reviews and recommendations of campgrounds and sites to each other regardless of how that site may be booked, and linking users to the appropriate site when they're ready to book.
 
-##Potential Domain Objects
+## Potential Domain Objects
 1. Reviews made by people who have camped at a particular campground or campsite
 2. Discussion threads/board
     * Tied to a specific location
@@ -20,13 +20,13 @@ My intent is to provide a better user experience through the development of a we
     * Can be shared just on a user's profile
     * Can be shared on the campground/campsite page
 
-##Potential Users
+## Potential Users
 1. Campers - Registered users wanting to be part of the community
 2. Location Managers - A registered user such as the forest service or other manager of a site
 3. Anonymous - Someone who hasn't set up an account, but would like to read the reviews or search for a campsite
 4. Admin - Manage the registered users and all content uploaded or contributed by registered users
 
-##User Goals
+## User Goals
 1. Campers
     1. Create a profile
     2. Update their profile
@@ -50,7 +50,7 @@ My intent is to provide a better user experience through the development of a we
     2. Add or remove campgrounds/campsites
     3. Add or remove posts/comments/pictures
 
-##User to User Relationships
+## User to User Relationships
 1. Campers
     1. Follow another camper
     2. Message with a location manager
@@ -63,7 +63,7 @@ My intent is to provide a better user experience through the development of a we
     1. Message with a camper
     2. message with a location manger
 
-##User to Domain Relationships
+## User to Domain Relationships
 1. Campers
     1. Liking a location
     2. Wishlisting a location
@@ -76,7 +76,7 @@ My intent is to provide a better user experience through the development of a we
     1. Manage user objects
     2. Manage discussion objects
 
-##Domain to Domain Relationships
+## Domain to Domain Relationships
 1. Reviews
     1. Linked to campground
     2. Linked to user object
