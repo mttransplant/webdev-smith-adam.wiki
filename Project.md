@@ -1,4 +1,5 @@
 #Campers Community
+
 ##Problem Statement and Overview
 The problem that this website addresses has to do with the inability for a community to form around the recommending, locating, and selecting of campsites in a particular state or region. Depending on the type of campsite, you may need to visit one of several different booking websites, which fragments community formation. 
 
