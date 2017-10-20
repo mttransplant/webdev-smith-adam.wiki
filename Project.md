@@ -92,3 +92,6 @@ My intent is to provide a better user experience through the development of a we
 5. Shared photos of campground/campsite
     1. Linked to campground
     2. linked to user object
+
+## UML Diagram
+https://www.lucidchart.com/invitations/accept/233a8381-4311-4416-aebc-e7cd0792f446
