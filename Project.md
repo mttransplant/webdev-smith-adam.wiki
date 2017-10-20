@@ -94,4 +94,4 @@ My intent is to provide a better user experience through the development of a we
     2. linked to user object
 
 ## UML Diagram
-https://www.lucidchart.com/invitations/accept/233a8381-4311-4416-aebc-e7cd0792f446
+<div style="width: 640px; height: 480px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:640px; height:480px" src="https://www.lucidchart.com/documents/embeddedchart/c8c86760-e2ab-465f-81e1-6caadc92cbce" id="U78GdnrNZVpa"></iframe></div>
